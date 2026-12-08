@@ -1,0 +1,14 @@
+# XKCDTok
+
+> XKCDTok
+
+## Pages
+
+- [XKCDTok](https://xkcdtok.com/)
+
+## Machine-readable
+
+- [Sitemap](https://xkcdtok.com/sitemap.txt)
+- [Robots.txt](https://xkcdtok.com/robots.txt)
+- [Markdown for agents](https://xkcdtok.com/): Send `Accept: text/markdown` on any page URL listed in the sitemap to get a plain Markdown version of that page instead of HTML. Static copies also live under `/md/` (for example https://xkcdtok.com/md/index.md).
+- [LLMs.txt (this file)](https://xkcdtok.com/llms.txt)
